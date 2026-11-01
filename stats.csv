@@ -5,3 +5,10 @@ month,package,registry,last_month_downloads
 2026-10,@geothai/maps-vue,npm,
 2026-10,@geothai/maps-svelte,npm,
 2026-10,geothai,pypi,48
+2026-11,@geothai/core,npm,245
+2026-11,@geothai/maps,npm,1297
+2026-11,@geothai/maps-react,npm,989
+2026-11,@geothai/maps-vue,npm,482
+2026-11,@geothai/maps-svelte,npm,480
+2026-11,geothai,npm,3513
+2026-11,geothai,pypi,48
